@@ -1,0 +1,51 @@
+body {
+    background-color: #fce4ec;
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transform: scale(0.9);
+    animation: scale-up 1s forwards cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+h1 {
+    color: #ffd700;
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    font-family: 'Dancing Script', cursive; /* Agrega esta línea */
+}
+
+.message {
+    color: #4b0082;
+    font-size: 1.2em;
+    margin-top: 20px;
+    font-family: 'Dancing Script', cursive; /* Agrega esta línea */
+}
+
+@keyframes scale-up {
+    0% { transform: scale(0.5); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+}
+
+.flowers-image { /* Esta es la clase que pusimos en el <img> */
+    max-width: 40%; /* Para que la imagen no sea demasiado grande y se ajuste */
+    height: auto;   /* Mantiene la proporción de la imagen */
+    border-radius: 10px; /* Bordes ligeramente redondeados (opcional) */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); /* Una pequeña sombra (opcional) */
+    animation: bounce 2s infinite ease-in-out; /* Mantenemos la animación de rebote */
+}
